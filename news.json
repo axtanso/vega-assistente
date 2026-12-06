@@ -1,47 +1,173 @@
 {
- "atualizado": "2026-12-06T07:41:19.090Z",
+ "atualizado": "2026-12-06T17:56:27.267Z",
  "itens": [
+  {
+   "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-06T17:47:32.000Z"
+  },
+  {
+   "titulo": "Tempestade que devastou três cidades do RS causou prejuízo de R$ 437 milhões no campo, aponta levantamento",
+   "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/tempestade-devastou-cidades-rs-prejuizo-campo-levantamento.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-06T17:46:37.000Z"
+  },
+  {
+   "titulo": "Carro bate em poste e deixa quatro feridos em Lençóis Paulista",
+   "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/06/carro-bate-em-poste-e-deixa-quatro-feridos-em-lencois-paulista.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-06T17:46:26.000Z"
+  },
+  {
+   "titulo": "Dono de propriedade rural do Paraná é multado em R$ 62 mil por desmatar florestas dentro e fora de área de preservação",
+   "link": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/06/dono-de-propriedade-rural-do-parana-e-multado-em-r-62-mil-por-desmatar-florestas-dentro-e-fora-de-area-de-preservacao.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-06T17:45:52.000Z"
+  },
+  {
+   "titulo": "Três onças-pardas são resgatadas de fundação após morte de responsável em São Sebastião, no litoral de SP",
+   "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/06/tres-oncas-pardas-sao-retiradas-de-fundacao-apos-morte-de-responsavel-em-sao-sebastiao-no-litoral-de-sp.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-06T17:45:42.000Z"
+  },
+  {
+   "titulo": "VÍDEO: duas crianças são resgatadas de carro trancado no DF; uma estava desacordada",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/video-duas-criancas-sao-resgatadas-de-carro-trancado-no-df-uma-estava-desacordada.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-06T17:44:45.000Z"
+  },
+  {
+   "titulo": "Memória RAM DDR5 em promoção: veja uma seleção de opções para turbinar seu PC ou notebook",
+   "link": "https://olhardigital.com.br/2026/12/06/reviews/memoria-ram-ddr5-em-promocao-veja-uma-selecao-de-opcoes-para-turbinar-seu-pc-ou-notebook/",
+   "fonte": "Olhar Digital",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T17:30:18.000Z"
+  },
+  {
+   "titulo": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
+   "link": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon-12/",
+   "fonte": "Olhar Digital",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T17:05:18.000Z"
+  },
+  {
+   "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-06T16:51:00.000Z"
+  },
+  {
+   "titulo": "Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia",
+   "link": "https://olhardigital.com.br/2026/12/06/pro/chefe-da-cia-cita-lei-chinesa-ao-comentar-suspeitas-no-caso-nvidia/",
+   "fonte": "Olhar Digital",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T16:40:46.000Z"
+  },
+  {
+   "titulo": "Hora de turbinar o setup: os melhores notebooks gamer em promoção na Amazon",
+   "link": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-turbinar-o-setup-os-melhores-notebooks-gamer-em-promocao-na-amazon/",
+   "fonte": "Olhar Digital",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T16:40:18.000Z"
+  },
+  {
+   "titulo": "Quer largar o relógio analógico? Veja uma seleção de smartwatches em promoção na Amazon",
+   "link": "https://olhardigital.com.br/2026/12/06/reviews/quer-largar-o-relogio-analogico-veja-uma-selecao-de-smartwatches-em-promocao-na-amazon/",
+   "fonte": "Olhar Digital",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T16:15:18.000Z"
+  },
+  {
+   "titulo": "Recordar TV resgata apresentação histórica de Belchior",
+   "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-06T16:01:00.000Z"
+  },
+  {
+   "titulo": "Hora de economizar: iPhones Apple em promoção na Amazon",
+   "link": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-29/",
+   "fonte": "Olhar Digital",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T15:50:18.000Z"
+  },
+  {
+   "titulo": "Sua banda larga está lenta? Brasil terá velocímetro oficial",
+   "link": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/",
+   "fonte": "Tecnoblog",
+   "categoria": "Tecnologia",
+   "data": "2026-12-06T15:20:19.000Z"
+  },
+  {
+   "titulo": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
+   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-06T15:19:00.000Z"
+  },
+  {
+   "titulo": "Sete municípios têm eleições suplementares neste domingo",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-06T15:11:00.000Z"
+  },
+  {
+   "titulo": "Grêmio x Palmeiras: Rádio Nacional transmite final da Copa do Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gremio-x-palmeiras-radio-nacional-transmite-final-da-copa-do-brasil",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-06T14:59:00.000Z"
+  },
+  {
+   "titulo": "Estudantes usam tecnologia para enfrentar problemas locais",
+   "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/estudantes-usam-tecnologia-para-enfrentar-problemas-locais",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-06T14:33:00.000Z"
+  },
+  {
+   "titulo": "Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
+   "data": "2026-12-06T14:02:44.000Z"
+  },
+  {
+   "titulo": "Bonsai: aposentado de São José do Rio Preto cultiva 150 árvores em miniatura",
+   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
+   "data": "2026-12-06T10:30:01.000Z"
+  },
+  {
+   "titulo": "Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas",
+   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
+   "data": "2026-12-06T10:30:00.000Z"
+  },
+  {
+   "titulo": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
+   "data": "2026-12-06T08:00:01.000Z"
+  },
   {
    "titulo": "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
    "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
    "data": "2026-12-06T07:00:01.000Z"
-  },
-  {
-   "titulo": "Centro de pesquisa se dedica a estudar o poder da amizade",
-   "link": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/06/centro-de-pesquisa-se-dedica-a-estudar-o-poder-da-amizade.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
-   "data": "2026-12-06T07:00:00.000Z"
-  },
-  {
-   "titulo": "Fuvest, CCXP e Primavera Sound: veja como fica o trânsito e o transporte público neste domingo em SP",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/fuvest-ccxp-e-primavera-sound-veja-como-fica-o-transito-e-o-transporte-publico-neste-domingo-em-sp.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
-   "data": "2026-12-06T07:00:00.000Z"
-  },
-  {
-   "titulo": "Câmeras digitais voltaram à moda: entenda os tipos e saiba como escolher",
-   "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/cameras-digitais-voltaram-a-moda-entenda-os-tipos-e-saiba-como-escolher.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
-   "data": "2026-12-06T07:00:00.000Z"
-  },
-  {
-   "titulo": "‘Atlântida Brasileira’: quase 40 anos após inundação de Petrolândia, igreja submersa corre risco de desabar à espera de tombamento",
-   "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/06/atlantida-brasileira-quase-40-anos-apos-inundacao-de-petrolandia-igreja-submersa-corre-risco-de-desabar-a-espera-de-tombamento.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
-   "data": "2026-12-06T07:00:00.000Z"
-  },
-  {
-   "titulo": "O gás lacrimogêneo pode ser mais perigoso para as mulheres?",
-   "link": "https://g1.globo.com/saude/noticia/2026/12/06/o-gas-lacrimogeneo-pode-ser-mais-perigoso-para-as-mulheres.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
-   "data": "2026-12-06T07:00:00.000Z"
   },
   {
    "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
@@ -51,123 +177,11 @@
    "data": "2026-12-06T06:00:00.000Z"
   },
   {
-   "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-06T06:00:00.000Z"
-  },
-  {
-   "titulo": "Mega-Sena 3095 pode pagar R$ 130 milhões neste domingo; g1 transmite ao vivo",
-   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-pode-pagar-r-130-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-06T03:00:00.000Z"
-  },
-  {
-   "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-05T23:54:00.000Z"
-  },
-  {
-   "titulo": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-05T23:33:00.000Z"
-  },
-  {
-   "titulo": "Anime de Free Fire estreia em abril de 2027 e será lançado gratuitamente no YouTube",
-   "link": "https://olhardigital.com.br/2026/12/05/games-e-consoles/anime-free-fire-daybreak-estreia-abril-2027-youtube/",
-   "fonte": "Olhar Digital",
-   "categoria": "Tecnologia",
-   "data": "2026-12-05T22:23:22.000Z"
-  },
-  {
-   "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-05T22:05:00.000Z"
-  },
-  {
-   "titulo": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
-   "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-05T21:47:00.000Z"
-  },
-  {
-   "titulo": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
-   "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-05T21:19:00.000Z"
-  },
-  {
-   "titulo": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
-   "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-05T21:05:00.000Z"
-  },
-  {
-   "titulo": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
-   "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
-   "fonte": "Olhar Digital",
-   "categoria": "Tecnologia",
-   "data": "2026-12-05T19:00:25.000Z"
-  },
-  {
    "titulo": "Apple pode voltar com o titânio nos iPhones",
    "link": "https://tecnoblog.net/noticias/apple-pode-voltar-com-o-titanio-nos-iphones/",
    "fonte": "Tecnoblog",
    "categoria": "Tecnologia",
    "data": "2026-12-05T18:46:35.000Z"
-  },
-  {
-   "titulo": "Smartwatches em promoção: veja uma seleção com boas opções na Amazon",
-   "link": "https://olhardigital.com.br/2026/12/05/reviews/smartwatches-em-promocao-veja-uma-selecao-com-boas-opcoes-na-amazon/",
-   "fonte": "Olhar Digital",
-   "categoria": "Tecnologia",
-   "data": "2026-12-05T18:32:56.000Z"
-  },
-  {
-   "titulo": "GTA VI, Resident Evil Requiem e mais: os jogos de Xbox que estão em destaque agora",
-   "link": "https://olhardigital.com.br/2026/12/05/reviews/gta-vi-resident-evil-requiem-e-mais-os-jogos-de-xbox-que-estao-em-destaque-agora/",
-   "fonte": "Olhar Digital",
-   "categoria": "Tecnologia",
-   "data": "2026-12-05T18:07:56.000Z"
-  },
-  {
-   "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-05T17:51:06.000Z"
-  },
-  {
-   "titulo": "GTA VI, Spider-Man 2 e mais: selecionamos os melhores jogos PS5 em promoção agora",
-   "link": "https://olhardigital.com.br/2026/12/05/reviews/gta-vi-spider-man-2-e-mais-selecionamos-os-melhores-jogos-ps5-em-promocao-agora-2/",
-   "fonte": "Olhar Digital",
-   "categoria": "Tecnologia",
-   "data": "2026-12-05T17:42:56.000Z"
-  },
-  {
-   "titulo": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
-   "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
-   "fonte": "Olhar Digital",
-   "categoria": "Tecnologia",
-   "data": "2026-12-05T17:35:22.000Z"
-  },
-  {
-   "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-05T08:42:44.000Z"
   },
   {
    "titulo": "Como usar o celular Android ou iPhone como webcam no PC",
@@ -196,13 +210,6 @@
    "fonte": "Tecnoblog",
    "categoria": "Tecnologia",
    "data": "2026-12-04T19:30:15.000Z"
-  },
-  {
-   "titulo": "iPhone Duo enfrenta falta de telas e peças para reparo",
-   "link": "https://tecnoblog.net/noticias/iphone-duo-enfrenta-falta-de-telas-e-pecas-para-reparo/",
-   "fonte": "Tecnoblog",
-   "categoria": "Tecnologia",
-   "data": "2026-12-04T18:48:24.000Z"
   }
  ]
 }
