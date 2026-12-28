@@ -1,47 +1,68 @@
 {
- "atualizado": "2026-12-27T22:22:12.441Z",
+ "atualizado": "2026-12-28T06:47:05.861Z",
  "itens": [
   {
-   "titulo": "Polícia Civil investiga agressão com barra de ferro em estabelecimento de lazer em São Tomé das Letras, MG",
-   "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/27/policia-civil-investiga-agressao-com-barra-de-ferro-em-estabelecimento-de-lazer-em-sao-tome-das-letras-mg.ghtml",
+   "titulo": "Condenada à morte, ex-premiê de Bangladesh promete voltar ao país após dois anos de exílio",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/28/condenada-a-morte-ex-premie-de-bangladesh-promete-voltar-ao-pais-apos-dois-anos-de-exilio.ghtml",
    "fonte": "g1",
    "categoria": "Geral",
-   "data": "2026-12-27T22:07:46.000Z"
+   "data": "2026-12-28T06:09:00.000Z"
   },
   {
-   "titulo": "O que se sabe sobre quadrilha que roubou R$ 3 milhões em medicamentos oncológicos no interior de SP",
-   "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/o-que-se-sabe-sobre-quadrilha-que-roubou-r-3-milhoes-em-medicamentos-oncologicos-no-interior-de-sp.ghtml",
+   "titulo": "O que se sabe sobre o incêndio em casa de repouso que matou idosa e deixou feridos na Zona Leste de SP",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/o-que-se-sabe-sobre-o-incendio-em-casa-de-repouso-que-matou-idosa-e-deixou-feridos-na-zona-leste-de-sp.ghtml",
    "fonte": "g1",
    "categoria": "Geral",
-   "data": "2026-12-27T22:05:15.000Z"
+   "data": "2026-12-28T06:01:34.000Z"
   },
   {
-   "titulo": "Chuva forte causa estragos e provoca pontos de alagamento em Ribeirão Preto, SP",
-   "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/chuva-forte-causa-estragos-e-provoca-alagamentos-em-ribeirao-preto-sp.ghtml",
+   "titulo": "A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/28/a-raridade-evolutiva-do-jacu-cigano-o-passaro-fedorento-da-amazonia-que-come-como-uma-vaca.ghtml",
    "fonte": "g1",
    "categoria": "Geral",
-   "data": "2026-12-27T21:59:45.000Z"
+   "data": "2026-12-28T06:00:00.000Z"
   },
   {
-   "titulo": "Ônibus tem motor danificado após ficar ilhado em enchente e precisa ser substituído em Campinas",
-   "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/onibus-tem-motor-danificado-apos-ficar-ilhado-em-enchente-e-precisa-ser-substituido-em-campinas.ghtml",
+   "titulo": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
    "fonte": "g1",
    "categoria": "Geral",
-   "data": "2026-12-27T21:58:49.000Z"
+   "data": "2026-12-28T06:00:00.000Z"
   },
   {
-   "titulo": "Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
+   "titulo": "Prefeitura baiana planeja comercialização de peixe-leão; especialista alerta para riscos",
+   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/28/especialista-alerta-para-riscos-de-comercializar-peixe-boi.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-28T06:00:00.000Z"
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Uruana (GO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-uruana-go-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
+   "fonte": "g1",
+   "categoria": "Geral",
+   "data": "2026-12-28T05:33:43.000Z"
+  },
+  {
+   "titulo": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
+   "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
+   "data": "2026-12-28T03:00:01.000Z"
+  },
+  {
+   "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
+   "data": "2026-12-28T00:17:17.000Z"
+  },
+  {
+   "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
+   "fonte": "g1 Economia",
+   "categoria": "Economia",
    "data": "2026-12-27T21:56:15.000Z"
-  },
-  {
-   "titulo": "Mulher é levada à delegacia por pegar sofá direto em loja após não receber produto que comprou, em Goiás",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/12/27/mulher-e-levada-a-delegacia-por-pegar-sofa-direto-em-loja-apos-nao-receber-produto-que-comprou-em-goias.ghtml",
-   "fonte": "g1",
-   "categoria": "Geral",
-   "data": "2026-12-27T21:46:05.000Z"
   },
   {
    "titulo": "China conclui investigações comerciais contra os EUA, mas não revela resultados",
@@ -49,6 +70,13 @@
    "fonte": "Olhar Digital",
    "categoria": "Tecnologia",
    "data": "2026-12-27T20:51:55.000Z"
+  },
+  {
+   "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
+   "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena",
+   "fonte": "Agência Brasil",
+   "categoria": "Geral",
+   "data": "2026-12-27T20:49:00.000Z"
   },
   {
    "titulo": "Códigos Negros busca arte que use IA para reverter imaginário racista",
@@ -100,13 +128,6 @@
    "data": "2026-12-27T18:24:00.000Z"
   },
   {
-   "titulo": "Economia Circular vai integrar currículos da Educação Profissional",
-   "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
-   "fonte": "Agência Brasil",
-   "categoria": "Geral",
-   "data": "2026-12-27T17:57:00.000Z"
-  },
-  {
    "titulo": "A Apple adiou dois recursos de IA do Apple Watch por privacidade",
    "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/a-apple-adiou-dois-recursos-de-ia-do-apple-watch-por-privacidade/",
    "fonte": "Olhar Digital",
@@ -140,27 +161,6 @@
    "fonte": "g1 Economia",
    "categoria": "Economia",
    "data": "2026-12-27T10:56:52.000Z"
-  },
-  {
-   "titulo": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-27T10:30:00.000Z"
-  },
-  {
-   "titulo": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-27T10:30:00.000Z"
-  },
-  {
-   "titulo": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
-   "fonte": "g1 Economia",
-   "categoria": "Economia",
-   "data": "2026-12-27T09:00:00.000Z"
   },
   {
    "titulo": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
